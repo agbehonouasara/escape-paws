@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>puzzel</title>
+    <link rel="stylesheet" href="/stylesheets/puzzel.css">
+   
+</head>
+<body>
+
+    <div class="bg"></div>
+
+    <div class="puzzel" id="puzzel">
+        <div class="box">
+            <div class="image" id="block1" draggable="true" ondragstart="drag(event)" style="--img:url(/images/imageonline/00.jpg);"></div>
+        </div>
+        <div class="box">
+            <div class="image" id="block2" draggable="true"ondragstart="drag(event)" style="--img:url(/images/imageonline/01.jpg);"></div>
+        </div>
+        <div class="box">
+            <div class="image" id="block3" draggable="true"ondragstart="drag(event)" style="--img:url(/images/imageonline/02.jpg);"></div>
+        </div>
+        <div class="box">
+            <div class="image" id="block4" draggable="true" ondragstart="drag(event)" style="--img:url(/images/imageonline/10.jpg);"></div>
+        </div>
+        <div class="box">
+            <div class="image" id="block5" draggable="true" ondragstart="drag(event)" style="--img:url(/images/imageonline/11.jpg);"></div>
+        </div>
+        <div class="box">
+            <div class="image" id="block6" draggable="true" ondragstart="drag(event)" style="--img:url(/images/imageonline/12.jpg);"></div>
+        </div>
+        <div class="box">
+            <div class="image" id="block7" draggable="true"ondragstart="drag(event)" style="--img:url(/images/imageonline/20.jpg);"></div>
+        </div>
+        <div class="box">
+            <div class="image" id="block8" draggable="true"ondragstart="drag(event)" style="--img:url(/images/imageonline/21.jpg);"></div>
+        </div>
+        <div class="box">
+            <div class="image" id="block9" draggable="true"ondragstart="drag(event)" style="--img:url(/images/imageonline/22.jpg);"></div>
+        </div>
+    </div>
+    <div class="puzzelmel">
+        <div class="box2" data-pos="1" ondrop="drop(event)" ondragover="dropOver(event)"></div>
+        <div class="box2" data-pos="2" ondrop="drop(event)" ondragover="dropOver(event)"></div>
+        <div class="box2" data-pos="3" ondrop="drop(event)" ondragover="dropOver(event)"></div>
+        <div class="box2" data-pos="4" ondrop="drop(event)" ondragover="dropOver(event)"></div>
+        <div class="box2" data-pos="5" ondrop="drop(event)" ondragover="dropOver(event)"></div>
+        <div class="box2" data-pos="6" ondrop="drop(event)" ondragover="dropOver(event)"></div>
+        <div class="box2" data-pos="7" ondrop="drop(event)" ondragover="dropOver(event)"></div>
+        <div class="box2" data-pos="8" ondrop="drop(event)" ondragover="dropOver(event)"></div>
+        <div class="box2" data-pos="9" ondrop="drop(event)" ondragover="dropOver(event)"></div>
+        
+    </div>
+     <button class="hidden" id="btn">continuer</button>
+     <audio id="bg-music" src="/sounds/jeu_music.mp3" loop></audio>
+<script src="/javascripts/music.js"></script>
+<script src="/javascripts/puzzel.js"></script>
+    
+</body>
+
+</html>

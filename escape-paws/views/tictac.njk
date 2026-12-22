@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> tic tac toe</title>
+    <link rel="stylesheet" href="/stylesheets/tictac.css">
+</head>
+<body>
+    <h1> MORPION</h1>
+    <hr>
+    <br>
+    <div class="game_carte">
+        <div data-cell-index="0" class="game-cell"></div>
+        <div data-cell-index="1" class="game-cell"></div>
+        <div data-cell-index="2" class="game-cell"></div>
+        <div data-cell-index="3" class="game-cell"></div>
+        <div data-cell-index="4" class="game-cell"></div>
+        <div data-cell-index="5" class="game-cell"></div>
+        <div data-cell-index="6" class="game-cell"></div>
+        <div data-cell-index="7" class="game-cell"></div>
+        <div data-cell-index="8" class="game-cell"></div>
+    </div>
+    
+
+    <div class="popup" id="popup">
+        <div class="popup_content">
+            <h2>C'EST BON VOUS AVEZ ACCES AU PLAN</h2>
+        <button id="btncont"> Continuer </button>
+       
+        </div>
+    </div>
+
+
+<audio id="bg-music" src="/sounds/jeu_music.mp3" loop></audio>
+<script src="/javascripts/music.js"></script>
+
+<script src="/javascripts/tictac.js"></script>
+</body>
+</html>

@@ -1,0 +1,246 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+*{
+    box-sizing: border-box;
+
+}
+/*style global de la page*/
+body{
+    display: flex;
+    background-color: rgb(175, 150, 165);
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-family:"Press Start 2P",sans-serif;
+    overflow: hidden;
+    height: 100vh;
+}
+ /*style general des titres h1*/
+h1{
+    font-weight: 500;
+    letter-spacing: -1.5px;
+    margin: 0;
+    margin-bottom: 15px;
+
+}
+/*Titre principal*/
+h1.title{
+    font-size: 25px;
+    line-height: 45px;
+    margin: 0;
+    text-shadow: 0 0 10px rgba(6, 24, 29, 0.5);
+
+}
+/* style des paragraphes*/
+p{
+    font-size: 14px;
+    font-weight: 100;
+    line-height: 20px;
+    letter-spacing: 0.5px;
+    margin: 20px 0 30px;
+    text-shadow:0 0 10px rgba(15, 60, 74, 0.5);
+
+}
+/* conteneur pour les boutons*/
+
+.content{
+    display: flex;
+    width: 100%;
+    height: 50px;
+    align-items: center;
+    justify-content: center;
+
+}
+/*style general des butons*/
+button{
+     position: relative;
+    border-radius:  20px;
+    border: 1px solid rosybrown;
+    background-color: rosybrown;
+    color: black;
+    font-size: 15px;
+    font-weight: 700;
+    margin: 10px;
+    padding: 12px 80px;
+    letter-spacing: normal;
+    text-transform: capitalize; 
+    transition:0.3s ease-in-out;
+    
+}
+/*effet au survol du bouton*/
+button:hover{
+    letter-spacing: 3px;
+
+}
+/*effet au clic*/
+button:active{
+    transform: scale(0.95);
+
+}
+button:focus{
+    outline: none;
+}
+/* bouton secondaire pour le scroll*/
+button.ghost{
+    background-color: rgb(132, 172, 158);
+    border: 2px solid rebeccapurple;
+    color: black;
+}
+
+/*icones dans les boutons*/
+button.ghost i{
+    position:absolute;
+    opacity: 1;
+    transition: 0.3s ease-in-out;
+}
+
+button.ghost:hover i.connexion{
+    left: 40px;
+    opacity: 1;
+}
+/*style des formulaires*/
+form{
+    background-color:rgb(178, 180, 175);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 0 50px;
+    height: 100%;
+    text-align: center;
+}
+
+/*champs de saisi des information*/
+input{
+    background-color: #eee;
+    border-radius: 10px;
+    border: none;
+    padding: 12px 15px;
+    margin: 8px 0;
+    width: 100%;
+}
+
+/*conteneur principal*/
+.container{
+    background-color: #d68a8a;
+    border-radius: 25px;
+    box-shadow: 0 14px 28px rgba(52, 69, 75, 0.5), 0 10px 10px rgba(39, 68, 77, 0.5);
+    position: relative;
+    overflow: hidden;
+    width: 800px;
+    max-width: 100%;
+    min-height: 500px;
+    transition: 0.6s ease-in-out;
+
+}
+/* conteneur commune au fomurlaires*/
+.form-container{
+    position: absolute;
+    top: 0;
+    height: 100%;
+    transition: all 0.6s ease-in-out;
+}
+/*formulaire de connexion */
+.connexion-container{
+    left: 0;
+    width: 50%;
+    z-index: 2;
+}
+/* deplacement quand le panneau droit est actif */
+.right-panel-active .connexion-container{
+    transform: translateX(100%);
+
+}
+
+/*animition d'apparition*/
+@keyframes show {
+    0%,
+    49.99%{
+        opacity: 0;
+        z-index: 1;
+    } 
+    50%,
+    100%{
+        opacity: 1;
+        z-index: 5;
+    
+    }   
+}
+/*conteneur de l'overlay*/
+.overlay-container{
+    position:absolute;
+    top: 0;
+    left: 50%;
+    width: 50%;
+    height: 100%;
+    overflow: hidden;
+    transition: transform 0.6s ease-in-out;
+    z-index: 100;
+}
+
+/*deplacement de l'overlay*/
+.right-panel-active .overlay-container{
+    transform: translateX(-100%);
+
+}
+/*overlay visuel*/
+.overlay{
+    background-image: url("/images/chat_login.gif");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 0 0;
+    color: beige;
+    position: relative;
+    left: -100%;
+    height: 100%;
+    width: 200%;
+    transform: translateX(0);
+    transition:  transform 0.6s ease-in-out;
+}
+/* filtre degrade sur l'overlay*/
+.overlay::before{
+    content: "";
+    position:absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    background: linear-gradient(
+        to top,
+        rgba(0,0,0,0) 40%,
+        rosybrown
+    );
+}
+/*mouvement overlay*/
+.right-panel-active .overlay{
+    transform: translateX(50%);
+
+}
+/* panels internes de l'overlay*/
+
+.overlay-panel{
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 0 40px;
+    text-align: center;
+    top: 0;
+    height: 100%;
+    width:50%;
+    transition: transform 0.6s ease-in-out ;
+}
+
+
+
+/*overlay droit*/
+.overlay-right{
+    right: 0;
+    transform: translateX(0);
+}
+
+.right-panel-active .overlay-right{
+    transform: translateX(20%);
+    
+}
+

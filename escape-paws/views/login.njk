@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>page de connexion</title>
+    <link rel="stylesheet" href="/stylesheets/login.css">
+
+</head>
+<body>  
+  <!--conteneur principal de la page-->
+    <div class="container" id="container"> 
+      
+      <!--formulaire de connexion-->
+        <div class="form-container connexion-container">
+          <form action = "/login" method = "post">
+            <h1> Bienvenue </h1>
+            Pseudo: <input type="text" id="firstname" name="pseudo" required><br>
+
+            <input type="submit" value="continuer" />          
+          </form>
+        </div>           
+
+        
+          
+
+        <!--panneau animer -->
+        <div class="overlay-container">
+            <div class="overlay">
+              <!--panneau de droite qui invite a s'inscrire-->
+                <div class="overlay-panel overlay-right">
+                    <h1 class="title"> Bonjour</h1>
+                    <p> La nourriture c'est la vie  </p>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <audio id="bg-music" src="/sounds/jeu_music.mp3" loop></audio>
+<script src="/javascripts/music.js"></script>
+
+    <script src ="/javascripts/login.js"></script>
+</body>
+</html>

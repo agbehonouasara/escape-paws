@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cinematique d'introduction</title>
+</head>
+
+<style>
+body{
+    margin: 0;
+    background: #000;
+    overflow: hidden;
+    }
+.video-container{
+    width: 100vw;
+    height: 100vh;
+    display : flex
+    align-items: center;
+    justify-content: center;
+    
+    }
+
+.video-container video{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    }
+    
+
+</style>
+
+   
+<body>
+    <button id="start">Commencer</button>
+
+    <div class="video-container">
+        <video id="cine" playsinline>
+            <source src="/images/video_intro.mp4" type="video/mp4">
+    
+        </video>
+
+        <audio id="bg-music" src="/sounds/jeu_music.mp3" loop></audio>
+
+    </div> 
+    <script>
+        const music = document.getElementById("bg-music");
+        const video = document.getElementById("cine"); 
+
+        document.getElementById("start").addEventListener("click", () => { 
+            video.muted = false; 
+            video.play(); 
+            music.play();
+            document.getElementById("start").style.display = "none"
+            });
+
+
+        video.addEventListener("ended", () => {
+            window.location.href= "bureau";
+        });
+
+    </script>
+     <audio id="bg-music" src="/sounds/jeu_music.mp3" loop></audio>
+<script src="/javascripts/music.js"></script>   
+</body>
+</html>

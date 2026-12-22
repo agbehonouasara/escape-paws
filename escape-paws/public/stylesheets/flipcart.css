@@ -1,0 +1,144 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    background-color:rgb(193, 151, 164);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    text-align: center;
+    padding: 20px;
+}
+
+
+.board{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 10px;
+    max-width:1400px ;
+    margin: 0 auto;
+
+}
+
+.card{
+    perspective: 1000px;
+}
+
+.card-inner {
+    position: relative;
+    width: 100%;
+    padding-top: 66%; /* Aspect ratio */
+    transform-style: preserve-3d;
+    transition: transform 0.6s;
+    cursor: pointer;
+}
+
+.flipped .card-inner{
+    transform: rotateY(180deg);
+}
+
+.card-front, .card-back {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backface-visibility: hidden;
+    padding: 10px;
+    font-size: 13px;
+    text-align: center;
+    transition: background 0.3s;
+    overflow: hidden;
+}
+
+.card-front{
+    background: rgb(156, 49, 92);
+    columns: white;
+    columns: #334;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 1);
+
+}
+
+.card-back{
+    background: white;
+    transform: rotateY(180deg);
+}
+.card-back img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+#message-victoire{
+    margin-top: 20px;
+    font-size: 18px;
+    min-height: 24px;
+    font-weight: bold;
+}
+
+.score{
+    font-size: 18px;
+    margin-bottom: 25px;
+    color: azure;
+
+}
+
+.matched {
+    pointer-events: none;
+    opacity: 0.9;
+}
+
+.matched .card-inner {
+    box-shadow: 0 0 12px rgba(0, 255, 0, 0.7);
+    animation: pop 0.4s ease;
+}
+
+
+button{
+    position: relative;
+    width: 100px;
+    height: 30px;
+    border-radius: 20px;
+    background-color:  rgb(238, 112, 158);
+    font-weight: bold;
+
+}
+
+.hidden{
+    display: none;
+}
+
+.img{
+    height: 50vh;
+    width: 30vw;
+}
+
+/* Mobile */
+@media (max-width: 600px){
+    body{
+        padding: 10px;
+    }
+
+    h1{
+        font-size: 22px;
+    }
+
+    .score{
+        font-size: 16px;
+    }
+
+    .board{
+        gap: 8px;
+    }
+}
+
+/* Tablette */
+@media (max-width: 900px){
+    .board{
+        max-width: 95%;
+    }
+}

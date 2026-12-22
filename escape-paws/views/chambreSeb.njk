@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>chambre1</title>
+   
+
+    <style>
+       html, body {
+        height: 100%;
+        margin: 0;
+      }
+      body {
+        display: flex;
+        position: relative;
+        justify-content: center;
+        align-items: center;
+        background-image: url('/images/chbSeb.jpg');
+        background-size: 100% 100%;        
+        background-position: center;   
+        background-repeat: no-repeat; 
+        min-width: 100vw;
+      }
+
+      .coffre{
+        position: absolute;
+        top: 70% ;
+        width: 100px;
+        right: 33%;
+        height: 40px; ;
+        cursor: pointer ;
+       
+      }
+</style>
+</head>
+
+
+<body>
+    
+<div class="coffre" id="chambre"></div>
+
+<audio id="bg-music" src="/sounds/jeu_music.mp3" loop></audio>
+<script src="/javascripts/music.js"></script>
+
+
+<script>
+  const cf = document.getElementById("chambre")
+  cf.addEventListener("click",() =>{
+    window.location.href = "Grill"
+  })
+</script>
+
+</body>
+</html>

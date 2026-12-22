@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>chambre de la baronne </title>
+    <link rel="stylesheet" href="/stylesheets/chbBar.css">
+</head>
+<body>
+    <div class="chambre1"></div>
+    
+   <div class ="zone-tableau" id="parch">
+        <img src="/images/chambreBar_obj.png" >
+    </div>
+        <a href="snake" class="zone-tableau" title="snake"></a>
+
+    <script>
+        const parchemin = document.getElementById("parch")
+
+        parchemin.addEventListener("click",()=>{
+            window.location.href ="snake"
+        })
+        
+    </script>
+
+    <audio id="bg-music" src="/sounds/jeu_music.mp3" loop></audio>
+<script src="/javascripts/music.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="/images/png" href="/images/icon.png">
+    <title>flappy</title>
+    <link rel="stylesheet" href="/stylesheets/flappy.css">
+</head>
+<body>
+    <div class="background"></div>
+    
+    <img src="/images/icon.png" alt="invalid-img"  class="chat" id="chat_1">
+    
+    <div class="message">
+        Start <p> <span style="color: brown">&uarr;</span>Entrer pour commencer</p>
+    </div>
+
+    <div class="score">
+        <span class="titre_score"></span>
+        <span class="valeur_score"></span>
+    </div>
+
+
+    <div id="victory-popup">
+    <div class="victory-content">
+        <button id="btncont">Continuer</button>
+    </div>
+</div>
+
+<audio id="bg-music" src="/sounds/jeu_music.mp3" loop></audio>
+<script src="/javascripts/music.js"></script>
+
+
+<script src="/javascripts/flappy.js"></script>
+</body>
+</html>

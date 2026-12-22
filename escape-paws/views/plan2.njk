@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>plan 2</title>
+</head>
+
+<style>
+    body{
+        margin: 0;
+        background: black;
+        overflow: hidden;
+    }
+
+    .image-container{
+        width: 100vw;
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .image-container img{
+        max-width: 100%;
+        max-height: auto;
+        object-fit: contain;
+        
+    }
+
+      button{
+    background-color:antiquewhite ;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+
+</style>
+<body>
+    <div class="image-container">
+    <h1> BRAVO  VOICI LE PLAN VOUS AVANCEZ BIEN</h1>
+    <p> <img src="/images/plan2.png" alt= "plan" ></p>
+    <button id="btncont"> Continuer</button>
+    </div>
+     <audio id="bg-music" src="/sounds/jeu_music.mp3" loop></audio>
+<script src="/javascripts/music.js"></script>
+
+<script>
+    document.getElementById("btncont").addEventListener("click",()=>{
+    window.location.href = "ChambreEdou"
+ })
+</script>
+
+</body>
+</html>

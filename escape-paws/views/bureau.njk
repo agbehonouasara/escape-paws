@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bureau de madame de lagerfeline </title>
+    <link rel="stylesheet" href="/stylesheets/bureau.css">
+</head>
+<body>
+    <div class="bureau"></div>
+    
+   <div class ="zone-bureau" id="parch">
+        <img src="/images/bureau_objet.png" >
+    </div>
+        <a href="puzzel" class="zone-bureau" title="tictac"></a>
+
+    <script>
+        const parchemin = document.getElementById("parch")
+
+       parchemin.addEventListener("click",()=>{
+           window.location.href ="tictac"
+        })
+        
+    </script>
+
+    <audio id="bg-music" src="/sounds/jeu_music.mp3" loop></audio>
+<script src="/javascripts/music.js"></script>
+
+</body>
+</html>

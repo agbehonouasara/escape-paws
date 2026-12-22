@@ -1,0 +1,136 @@
+@font-face {
+  font-family: "Arcade";
+  src: url('/assets/Arcade.ttf');
+}
+
+:root {
+  --color-2: pink;
+  --color-3: #f74c96;
+  --color-4: #fc94cd;
+  --color-5 : rgb(225, 10, 121);
+
+}
+
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+}
+
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0;
+  
+}
+
+
+.text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 80px;
+    font-family: 'Arcade';
+    font-weight: bold;
+    text-shadow: 3px 3px 0 var(--color-2), 6px 6px 0 var(--color-3),
+    9px 9px var(--color-4), 12px 12px 0 var(--color-5);
+    color: rgb(241, 222, 230);
+    font-weight: 500;
+    text-align: center;
+    animation: shadows 1.5s ease-in infinite;
+    letter-spacing: 0.5rem;
+}
+
+.text p{
+  margin-top: 70px;
+  margin-bottom: 10px;
+}
+
+.img{
+  display: flex;
+  align-items: center;
+}
+
+
+@keyframes shadows {
+  0% {
+    text-shadow: none;
+  }
+  10% {
+    transform: translate(-3px, -3px);
+    text-shadow: 3px 3px 0 var(--color-2);
+  }
+  20% {
+    transform: translate(-6px, -6px);
+    text-shadow: 3px 3px 0 var(--color-2),
+      6px 6px 0 var(--color-3);
+  }
+  30% {
+    transform: translate(-9px, -9px);
+    text-shadow: 3px 3px 0 var(--color-2),
+      6px 6px 0 var(--color-3), 9px 9px var(--color-4);
+  }
+  40% {
+    transform: translate(-12px, -12px);
+    text-shadow: 3px 3px 0 var(--color-2),
+      6px 6px 0 var(--color-3), 9px 9px var(--color-4);
+    
+  }
+  50% {
+    transform: translate(-12px, -12px);
+    text-shadow: 3px 3px 0 var(--color-2),
+      6px 6px 0 var(--color-3), 9px 9px var(--color-4);
+     
+  }
+   60% {
+    text-shadow: 3px 3px 0 var(--color-2),
+      6px 6px 0 var(--color-3), 9px 9px var(--color-4),
+      12px 12px 0 var(--color-5);
+  }
+  70% {
+    text-shadow: 3px 3px 0 var(--color-2),
+      6px 6px 0 var(--color-3), 9px 9px var(--color-4);
+  }
+  80% {
+    text-shadow: 3px 3px 0 var(--color-2),
+      6px 6px 0 var(--color-3);
+  }
+  90% {
+    text-shadow: 3px 3px 0 var(--color-2);
+  }
+  100% {
+    text-shadow: none;
+  }
+}
+
+.loading-container { /* La barre principale*/
+    width: 300px; 
+    text-align: center;
+    font-family: 'Arcade';
+    color : pink;
+    font-size: 24px;
+}
+
+#barre { /* Fond de la barre */
+    width: 100%;
+    height: 20px;
+    border: 2px solid pink;
+    margin-top: 10px;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: white; 
+}
+
+#progres { /*Remplissage*/
+    width: 0%; 
+    height: 100%;
+    background-color: pink;
+    transition: width 0.3s ease;
+}
+

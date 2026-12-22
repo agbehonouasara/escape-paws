@@ -1,0 +1,75 @@
+body{
+    background-image: url('/images/dos\ chat.jpg');
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: antiquewhite;
+    text-align: center;
+}
+
+hr{
+    width: 500px;
+    height: 2px;
+    background-color: rgb(154, 136, 3);
+    border: 0;
+}
+
+
+.game_carte{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+    width: min(90vw, 450px);
+    height: 450px;
+    aspect-ratio: 1/1;
+    margin: 0 auto;
+    background-color: rgb(33, 31, 28);
+    border: 6px solid rgb(37, 3, 2);
+    border-radius: 10px;
+    padding: 5px;
+    box-sizing: border-box;
+}
+
+.game-cell{
+    border: 4px solid rgb(37, 3, 2);
+    border-radius: 5px;
+    font-size: 8vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    aspect-ratio: 1/1;
+    cursor: pointer;
+    background-color: rgba(255, 255, 255, 0.1);
+    transition: background 0.2s;
+
+}
+
+.game-cell:hover{
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+.popup{
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0,6);
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+.popup.show{
+    display: flex;
+}
+
+.popup_content{
+    background:rgb(192, 166, 38) ;
+    color: black;
+    padding: 20px 30 px;
+    border-radius: 10px;
+    text-align: center;
+    min-width: 200px;
+}
+
+button{
+    background-color:antiquewhite ;
+    border-radius: 10px;
+    font-weight: bold;
+}
